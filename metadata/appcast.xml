@@ -3,11 +3,11 @@
     <channel>
         <title>猫在</title>
         <item>
-            <title>0.1.103</title>
-            <sparkle:version>0.1.103</sparkle:version>
-            <sparkle:shortVersionString>0.1.103</sparkle:shortVersionString>
+            <title>0.1.109</title>
+            <sparkle:version>0.1.109</sparkle:version>
+            <sparkle:shortVersionString>0.1.109</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz" length="58325505" type="application/octet-stream" sparkle:edSignature="njmDFdmZ1IvWdOCxhkqBoifWDup9mbkQx7iz0SMpEuxyfqZwYpW7tm1TdAkArEe8bAmQvC4HCptiy6BW+ZcLCw=="/>
+            <enclosure url="https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz" length="53204277" type="application/octet-stream" sparkle:edSignature="lgjwXf1zmnAUUGH7PBBxZpjC1CtFKF2XGO7TGJzHVOJldjeeiyYvrGKYB/uxKBzN2ZgK27hyY2TBLZhopw6bCg=="/>
         </item>
     </channel>
 </rss>
