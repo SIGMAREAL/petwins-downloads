@@ -2,23 +2,23 @@
   "schemaVersion": 2,
   "productName": "PEtwins",
   "channel": "latest",
-  "version": "0.1.103",
-  "tag": "v0.1.103",
-  "publishedAt": "2026-12-02T13:26:46.726Z",
+  "version": "0.1.109",
+  "tag": "v0.1.109",
+  "publishedAt": "2026-12-10T11:03:30.682Z",
   "repoUrl": "https://github.com/SIGMAREAL/petwins-downloads",
-  "releaseUrl": "https://github.com/SIGMAREAL/petwins-downloads/releases/tag/v0.1.103",
+  "releaseUrl": "https://github.com/SIGMAREAL/petwins-downloads/releases/tag/v0.1.109",
   "downloads": {
     "dmg": {
-      "name": "Petwins_0.1.103_aarch64.dmg",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.dmg"
+      "name": "Petwins_0.1.109_aarch64.dmg",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.dmg"
     },
     "updater": {
-      "name": "Petwins_0.1.103_aarch64.app.tar.gz",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz"
+      "name": "Petwins_0.1.109_aarch64.app.tar.gz",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz"
     },
     "updaterSignature": {
-      "name": "Petwins_0.1.103_aarch64.app.tar.gz.sig",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz.sig"
+      "name": "Petwins_0.1.109_aarch64.app.tar.gz.sig",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz.sig"
     }
   },
   "manifestAsset": {
@@ -40,16 +40,16 @@
   "downloadsByTarget": {
     "darwin-aarch64": {
       "dmg": {
-        "name": "Petwins_0.1.103_aarch64.dmg",
-        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.dmg"
+        "name": "Petwins_0.1.109_aarch64.dmg",
+        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.dmg"
       },
       "updater": {
-        "name": "Petwins_0.1.103_aarch64.app.tar.gz",
-        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz"
+        "name": "Petwins_0.1.109_aarch64.app.tar.gz",
+        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz"
       },
       "updaterSignature": {
-        "name": "Petwins_0.1.103_aarch64.app.tar.gz.sig",
-        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz.sig"
+        "name": "Petwins_0.1.109_aarch64.app.tar.gz.sig",
+        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz.sig"
       }
     },
     "darwin-x86_64": {
@@ -78,21 +78,21 @@
   },
   "targets": {
     "darwin-aarch64": {
-      "version": "0.1.103",
-      "tag": "v0.1.103",
-      "publishedAt": "2026-12-02T13:26:46.726Z",
+      "version": "0.1.109",
+      "tag": "v0.1.109",
+      "publishedAt": "2026-12-10T11:03:30.682Z",
       "downloads": {
         "dmg": {
-          "name": "Petwins_0.1.103_aarch64.dmg",
-          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.dmg"
+          "name": "Petwins_0.1.109_aarch64.dmg",
+          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.dmg"
         },
         "updater": {
-          "name": "Petwins_0.1.103_aarch64.app.tar.gz",
-          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz"
+          "name": "Petwins_0.1.109_aarch64.app.tar.gz",
+          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz"
         },
         "updaterSignature": {
-          "name": "Petwins_0.1.103_aarch64.app.tar.gz.sig",
-          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.103/Petwins_0.1.103_aarch64.app.tar.gz.sig"
+          "name": "Petwins_0.1.109_aarch64.app.tar.gz.sig",
+          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.109/Petwins_0.1.109_aarch64.app.tar.gz.sig"
         }
       }
     },
