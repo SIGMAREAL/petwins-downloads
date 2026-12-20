@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "productName": "PEtwins",
-  "updatedAt": "2026-12-20T13:16:32.305Z",
+  "updatedAt": "2026-12-20T13:16:34.009Z",
   "channels": {
     "dogfood": {
       "darwin-x86_64": {
-        "version": "0.1.120",
-        "tag": "v0.1.120",
-        "updatedAt": "2026-12-17T23:14:50.610Z"
+        "version": "0.1.122",
+        "tag": "v0.1.122",
+        "updatedAt": "2026-12-20T13:16:34.009Z"
       },
       "darwin-aarch64": {
         "version": "0.1.122",
