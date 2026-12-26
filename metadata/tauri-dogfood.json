@@ -1,15 +1,15 @@
 {
-  "version": "0.1.123",
-  "notes": "Petwins 0.1.123",
-  "pub_date": "2026-12-22T11:28:44.785Z",
+  "version": "0.1.124",
+  "notes": "Petwins 0.1.124",
+  "pub_date": "2026-12-26T02:18:28.447Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaTlNOTFLK21LMElOWUVOVWc5Tmg3V1dQVDBiTkZPMnFyVStaN0ExdmRkQTYyZXR6NzJ1RnFqQlRVRnkwVTI2TmYyWDFydEdLejFEZFFSa1hqOHowMnZBdWl3QVVBYWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM3MjgwCWZpbGU6UGV0d2lucy5hcHAudGFyLmd6CjFiNXJucktqaHExc0duM2tFR3BFb0JhSnQ0ZFc1Q016Y29VUFhMaHJxQTBmY1RRYUV1MkhJSkNLQk51dzZsVUE5N1IydVBGdjVFM1E4M1BKSmpjcUNBPT0K",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaTlNOTFLK21LMExaRDY0U1FmZmlKOVdIL2hoYWgrOU5hWXMyeVV0K2RESjJzaUIrekJnY3F1TEhzVDlWdlVaeUFpS1pOWms0ZTBTQXR6N3NUUE4ydnpyYm5zejZBaHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUwMTI0CWZpbGU6UGV0d2lucy5hcHAudGFyLmd6CmdNN2dlM2U1SW1DcGFpRG1Td3pIWnRjdDA4RCtuME03dER3THp6eWg0OUpsZEpTSDdGWmRkZ2c3b0E5RHI4RVM3ZTN6MDJ6a3NIYmZqUjNKOGR1QUFRPT0K",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_x64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaTlNOTFLK21LMEpTUGtMSzNQdmxud1Fsa2NwUmhmdGx3T01lZFFiWlE0SThOazQ0Y0hrWlFmcHhqYk5leVdqWnB0LzJBcnFjWlJVeDBwQTZpVVhZWkpwT3dJeUpOT1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM2NjczCWZpbGU6UGV0d2lucy5hcHAudGFyLmd6CmRYQ1k1cWhHWEo2ZTBoR2Q5MkdzU0dwNlBydUtNcUpKMWJ4RDNQNUptSWxkOEZSSmpXUGxvQklocnZlQVJTZ09XK2Rhcy9EWEJMdU8rbzFXdnh2MEFRPT0K",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaTlNOTFLK21LME9ZQWJBYU1jYkpkT1dDUGxFeHprTkVBbFNjLzZuNTdIM3UxZHhEK05obGlGbzY3QjIxU2c5Z3NGWlBTK3dQZTJwL1h3S3c3V1ZDVmZhcWl1NEVZbWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ5NDMzCWZpbGU6UGV0d2lucy5hcHAudGFyLmd6CkFhc0trdmdzUVRXK1V3N1JiMDE2WGw3MlN2Z3FKK2t0L3Nyb0FtNCtVTEYydk9tWmppT0pCeW5mcDNnL3VZNGVVSXB4bEdUelhPTmJHL203dWVVSkJBPT0K",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz"
     }
   }
 }
