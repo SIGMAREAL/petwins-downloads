@@ -2,24 +2,24 @@
   "schemaVersion": 2,
   "productName": "PEtwins",
   "channel": "dogfood",
-  "version": "0.1.123",
-  "tag": "v0.1.123",
-  "publishedAt": "2026-12-22T11:25:29.001Z",
-  "sourceSha": "a3519d18ba8b2484a1333ef29231b9c117cfd32c",
+  "version": "0.1.124",
+  "tag": "v0.1.124",
+  "publishedAt": "2026-12-26T02:17:01.817Z",
+  "sourceSha": "cedb8c67872ae81cfd0decc63c1161915d88eed3",
   "repoUrl": "https://github.com/SIGMAREAL/petwins-downloads",
-  "releaseUrl": "https://github.com/SIGMAREAL/petwins-downloads/releases/tag/v0.1.123",
+  "releaseUrl": "https://github.com/SIGMAREAL/petwins-downloads/releases/tag/v0.1.124",
   "downloads": {
     "dmg": {
-      "name": "Petwins_0.1.123_aarch64.dmg",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.dmg"
+      "name": "Petwins_0.1.124_aarch64.dmg",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.dmg"
     },
     "updater": {
-      "name": "Petwins_0.1.123_aarch64.app.tar.gz",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz"
+      "name": "Petwins_0.1.124_aarch64.app.tar.gz",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz"
     },
     "updaterSignature": {
-      "name": "Petwins_0.1.123_aarch64.app.tar.gz.sig",
-      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz.sig"
+      "name": "Petwins_0.1.124_aarch64.app.tar.gz.sig",
+      "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz.sig"
     }
   },
   "manifestAsset": {
@@ -35,8 +35,8 @@
     "path": "app/channels/dogfood/appcast.xml"
   },
   "platformSparkleAppcastAsset": {
-    "name": "sparkle-dogfood-macos-x64.xml",
-    "path": "app/channels/dogfood/macos/x64/appcast.xml"
+    "name": "sparkle-dogfood-macos-arm64.xml",
+    "path": "app/channels/dogfood/macos/arm64/appcast.xml"
   },
   "downloadsByTarget": {
     "darwin-x86_64": {
@@ -55,16 +55,16 @@
     },
     "darwin-aarch64": {
       "dmg": {
-        "name": "Petwins_0.1.123_aarch64.dmg",
-        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.dmg"
+        "name": "Petwins_0.1.124_aarch64.dmg",
+        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.dmg"
       },
       "updater": {
-        "name": "Petwins_0.1.123_aarch64.app.tar.gz",
-        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz"
+        "name": "Petwins_0.1.124_aarch64.app.tar.gz",
+        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz"
       },
       "updaterSignature": {
-        "name": "Petwins_0.1.123_aarch64.app.tar.gz.sig",
-        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz.sig"
+        "name": "Petwins_0.1.124_aarch64.app.tar.gz.sig",
+        "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz.sig"
       }
     }
   },
@@ -90,24 +90,24 @@
       "sourceSha": "a3519d18ba8b2484a1333ef29231b9c117cfd32c"
     },
     "darwin-aarch64": {
-      "version": "0.1.123",
-      "tag": "v0.1.123",
-      "publishedAt": "2026-12-22T11:25:29.001Z",
+      "version": "0.1.124",
+      "tag": "v0.1.124",
+      "publishedAt": "2026-12-26T02:17:01.817Z",
       "downloads": {
         "dmg": {
-          "name": "Petwins_0.1.123_aarch64.dmg",
-          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.dmg"
+          "name": "Petwins_0.1.124_aarch64.dmg",
+          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.dmg"
         },
         "updater": {
-          "name": "Petwins_0.1.123_aarch64.app.tar.gz",
-          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz"
+          "name": "Petwins_0.1.124_aarch64.app.tar.gz",
+          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz"
         },
         "updaterSignature": {
-          "name": "Petwins_0.1.123_aarch64.app.tar.gz.sig",
-          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.123/Petwins_0.1.123_aarch64.app.tar.gz.sig"
+          "name": "Petwins_0.1.124_aarch64.app.tar.gz.sig",
+          "url": "https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.124/Petwins_0.1.124_aarch64.app.tar.gz.sig"
         }
       },
-      "sourceSha": "a3519d18ba8b2484a1333ef29231b9c117cfd32c"
+      "sourceSha": "cedb8c67872ae81cfd0decc63c1161915d88eed3"
     }
   }
 }
