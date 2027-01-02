@@ -4,7 +4,7 @@
   "channel": "dogfood",
   "version": "0.1.134",
   "tag": "v0.1.134",
-  "publishedAt": "2027-01-02T11:23:24.246Z",
+  "publishedAt": "2027-01-02T11:44:16.424Z",
   "sourceSha": "674aeb314f7898980adb919db06b71a0df728d94",
   "repoUrl": "https://github.com/SIGMAREAL/petwins-downloads",
   "releaseUrl": "https://github.com/SIGMAREAL/petwins-downloads/releases/tag/v0.1.134",
@@ -101,7 +101,7 @@
     "darwin-aarch64": {
       "version": "0.1.134",
       "tag": "v0.1.134",
-      "publishedAt": "2027-01-02T11:23:24.246Z",
+      "publishedAt": "2027-01-02T11:44:16.424Z",
       "downloads": {
         "dmg": {
           "name": "Petwins-Beta_0.1.134_aarch64.dmg",
