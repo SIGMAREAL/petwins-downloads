@@ -1,13 +1,13 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>猫在</title>
+        <title>猫在 Beta</title>
         <item>
-            <title>0.1.131</title>
-            <sparkle:version>0.1.131</sparkle:version>
-            <sparkle:shortVersionString>0.1.131</sparkle:shortVersionString>
+            <title>0.1.134</title>
+            <sparkle:version>0.1.134</sparkle:version>
+            <sparkle:shortVersionString>0.1.134</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.131/Petwins_0.1.131_x64.app.tar.gz" length="112427368" type="application/octet-stream" sparkle:edSignature="9Pu/+fWs4tEU4l0tZhWmFI+wvhtM/6rU/hw01+F03Ta1MN/O0knXYs1AJmcNxzeloeao1Wfi573YYUZdRgccBw=="/>
+            <enclosure url="https://github.com/SIGMAREAL/petwins-downloads/releases/download/v0.1.134/Petwins-Beta_0.1.134_x64.app.tar.gz" length="61092508" type="application/octet-stream" sparkle:edSignature="rcpIzR6ZJ+wZlH1BfT8nhJZ5Cb+mYB4pVs8Es3xok7VdlLUBFFVgxy5fWbw/3+FZeGrsdyf5Sc8UzgxEqp0IAg=="/>
         </item>
     </channel>
 </rss>
