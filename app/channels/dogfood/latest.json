@@ -69,10 +69,10 @@
     },
     "windows-x86_64": {
       "installer": {
-        "name": "Petwins_0.1.131_x64-support-production-setup.exe",
-        "url": "https://download.petwins.site/files/petwins-windows/v0.1.131/Petwins_0.1.131_x64-support-production-setup.exe",
-        "sha256": "3ed0944812364e1d3f45564adb77b9fff22b94f2c8591fe6916b015ffc434f63",
-        "bytes": 47194430,
+        "name": "PetwinsBeta_0.1.134_x64-support-production-setup.exe",
+        "url": "https://download.petwins.site/files/petwins-windows/v0.1.134/PetwinsBeta_0.1.134_x64-support-production-setup.exe",
+        "sha256": "bea80d66fb69b24e38e51ab1d4b411093b8b8ce1d0c49b31c65669695ed88560",
+        "bytes": 47305062,
         "authenticode": "unsigned"
       }
     }
@@ -119,16 +119,16 @@
       "sourceSha": "674aeb314f7898980adb919db06b71a0df728d94"
     },
     "windows-x86_64": {
-      "version": "0.1.131",
-      "tag": "v0.1.131",
-      "sourceSha": "f444aa243ca4f04c338d83aa88850f43e4292541",
-      "publishedAt": "2027-01-01T15:10:24.245Z",
+      "version": "0.1.134",
+      "tag": "v0.1.134",
+      "sourceSha": "674aeb314f7898980adb919db06b71a0df728d94",
+      "publishedAt": "2027-01-02T11:54:19.261Z",
       "downloads": {
         "installer": {
-          "name": "Petwins_0.1.131_x64-support-production-setup.exe",
-          "url": "https://download.petwins.site/files/petwins-windows/v0.1.131/Petwins_0.1.131_x64-support-production-setup.exe",
-          "sha256": "3ed0944812364e1d3f45564adb77b9fff22b94f2c8591fe6916b015ffc434f63",
-          "bytes": 47194430,
+          "name": "PetwinsBeta_0.1.134_x64-support-production-setup.exe",
+          "url": "https://download.petwins.site/files/petwins-windows/v0.1.134/PetwinsBeta_0.1.134_x64-support-production-setup.exe",
+          "sha256": "bea80d66fb69b24e38e51ab1d4b411093b8b8ce1d0c49b31c65669695ed88560",
+          "bytes": 47305062,
           "authenticode": "unsigned"
         }
       }
